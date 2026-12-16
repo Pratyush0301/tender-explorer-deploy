@@ -1,0 +1,31 @@
+{
+ "countries": [
+  "DEU",
+  "POL",
+  "FRA"
+ ],
+ "data_from": "2024-10-01",
+ "data_to": "2026-12-15",
+ "open_as_of": "2026-12-16",
+ "open_dropped_long_running": 2120,
+ "minimum": {
+  "lots": 30,
+  "notices_for_concentration": 20
+ },
+ "model": {
+  "test_period": [
+   "2026-07-01",
+   "2026-12-14"
+  ],
+  "test": {
+   "n": 102770,
+   "positive_rate": 0.32829619538775906,
+   "log_loss": 0.49816363271946756,
+   "brier": 0.16442084579990915,
+   "pr_auc": 0.6502614009821213,
+   "roc_auc": 0.8039123325030999,
+   "ece": 0.01759094727969133
+  },
+  "baseline_log_loss": 0.5261955170136469
+ }
+}

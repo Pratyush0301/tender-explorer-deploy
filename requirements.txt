@@ -1,0 +1,5 @@
+fastapi==0.168.1
+uvicorn==0.57.0
+pandas==3.1.2
+pyarrow==26.0.1
+numpy==2.5.5
