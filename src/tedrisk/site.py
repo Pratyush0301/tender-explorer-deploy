@@ -45,7 +45,11 @@ class RateLimiter:
 
 
 def client_id(request: Request) -> str:
-    """Behind one proxy the caller is the last forwarded address (earlier ones can be faked)."""
+    """The visitor's address. Behind Render the last forwarded hop is a changing proxy, so the
+    front network's own header comes first; without it, the last forwarded address is used."""
+    visitor = request.headers.get("cf-connecting-ip")
+    if visitor:
+        return visitor.strip()
     forwarded = request.headers.get("x-forwarded-for")
     if forwarded:
         return forwarded.split(",")[-1].strip()
